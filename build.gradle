@@ -2,10 +2,9 @@ plugins {
     id 'groovy'
     id 'org.openjfx.javafxplugin' version '0.0.13'
     id 'application'
+    id 'org.jetbrains.kotlin.jvm'
 }
 
-sourceCompatibility = '11'
-targetCompatibility = '11'
 
 group = 'com.github.goguma9071.HJCalender'
 version = '0.01-ALPHA'
@@ -27,8 +26,12 @@ dependencies {
     implementation "io.github.kawamuray.wasmtime:wasmtime-java:0.19.0"
     testImplementation platform('org.junit:junit-bom:5.10.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8"
 }
 
 test {
     useJUnitPlatform()
+}
+kotlin {
+    jvmToolchain(11)
 }

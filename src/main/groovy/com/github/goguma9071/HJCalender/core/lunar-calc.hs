@@ -1,4 +1,3 @@
-
 zodiac :: Integer -> String
 
 zodiac year = 
@@ -7,3 +6,5 @@ zodiac year =
         index = fromIntegral (year `mod `12)
 
     in animals !! index
+
+
