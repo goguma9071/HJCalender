@@ -1,0 +1,32 @@
+/* 기본 폰트와 배경 설정 */
+.root {
+    -fx-font-family: "Malgun Gothic";
+    -fx-background-color: #f4f4f4;
+}
+
+/* 달력 그리드 스타일 */
+.calendar-grid {
+    -fx-padding: 10;
+}
+
+/* 요일 헤더 라벨 (일, 월, 화...) */
+.day-header-label {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+/* 날짜 숫자 라벨 */
+.day-cell {
+    -fx-font-size: 14px;
+    -fx-alignment: center;
+}
+
+/* 일요일 스타일 */
+.day-cell.sunday {
+    -fx-text-fill: red;
+}
+
+/* 토요일 스타일 */
+.day-cell.saturday {
+    -fx-text-fill: blue;
+}
