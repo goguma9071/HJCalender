@@ -10,7 +10,7 @@ import javafx.scene.layout.GridPane
 import javafx.scene.layout.HBox
 import java.time.LocalDate
 
-// BorderPane 자체를 상속받아 하나의 완성된 '달력 컴포넌트'로 만듭니다.
+// BorderPane 자체를 상속받아 하나의 완성된 '달력 컴포넌트'로 만든다
 class CalendarPane extends BorderPane {
 
     // 이 컴포넌트가 자신의 상태(현재 연/월)를 직접 관리합니다.

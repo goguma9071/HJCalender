@@ -21,9 +21,9 @@ class LunarCalculator implements AutoCloseable {
         try {
             // Wasm 모듈 로드
             // 리소스 경로를 사용하여 WASM 파일 로드
-            def resource = getClass().getResource("/com/github/goguma9071/HJCalender/core/lunar-calc.hs")
+            def resource = getClass().getResource("/com/github/goguma9071/HJCalender/core/SexagenaryCycleYears.hs")
             if (resource == null) {
-                throw new IOException("lunar-calc.hs not found in resources")
+                throw new IOException("SexagenaryCycleYears.hs not found in resources")
             }
             def wasmPath = Paths.get(resource.toURI())
             def moduleBytes = Files.readAllBytes(wasmPath)
